@@ -31,7 +31,7 @@ importers:
         version: 3.9.10
       webpack:
         specifier: ^4.39.3
-        version: 4.47.0(webpack-cli@3.3.12)
+        version: 4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12)
       webpack-cli:
         specifier: ^3.3.7
         version: 3.3.12(webpack@4.47.0)
@@ -1674,8 +1674,8 @@ packages:
     peerDependencies:
       webpack: ^4.0.0
 
-  terser@4.8.1:
-    resolution: {integrity: sha512-4GnLC0x667eJG0ewJTa6z/yXrbLGv80D9Ru6HIpCQmO+Q4PfEtBFi0ObSckqwL6VyQv/7ENJieXHo2ANmdQwgw==}
+  terser@4.8.2:
+    resolution: {integrity: sha512-NkZpvrU8jdSI9KDqpiVyXT+pa2/SLDKnQ1/G2/2ukjT1sFfNvOAc8Nm0ftQUrvBs0miGLVIA9lW00f9Ld5IDFA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -2053,7 +2053,7 @@ snapshots:
     dependencies:
       color-convert: 1.9.3
 
-  anymatch@2.0.0:
+  anymatch@2.0.0(supports-color@6.1.0):
     dependencies:
       micromatch: 3.1.10(supports-color@6.1.0)
       normalize-path: 2.1.1
@@ -2296,9 +2296,9 @@ snapshots:
       escape-string-regexp: 1.0.5
       supports-color: 5.5.0
 
-  chokidar@2.1.8:
+  chokidar@2.1.8(supports-color@6.1.0):
     dependencies:
-      anymatch: 2.0.0
+      anymatch: 2.0.0(supports-color@6.1.0)
       async-each: 1.0.6
       braces: 2.3.2(supports-color@6.1.0)
       glob-parent: 3.1.0
@@ -2307,7 +2307,7 @@ snapshots:
       is-glob: 4.0.3
       normalize-path: 3.0.0
       path-is-absolute: 1.0.1
-      readdirp: 2.2.1
+      readdirp: 2.2.1(supports-color@6.1.0)
       upath: 1.2.0
     optionalDependencies:
       fsevents: 1.2.13
@@ -2466,7 +2466,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       schema-utils: 2.7.1
       semver: 6.3.1
-      webpack: 4.47.0(webpack-cli@3.3.12)
+      webpack: 4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12)
 
   cssesc@3.0.0: {}
 
@@ -3554,7 +3554,7 @@ snapshots:
       string_decoder: 1.1.1
       util-deprecate: 1.0.2
 
-  readdirp@2.2.1:
+  readdirp@2.2.1(supports-color@6.1.0):
     dependencies:
       graceful-fs: 4.2.11
       micromatch: 3.1.10(supports-color@6.1.0)
@@ -3861,7 +3861,7 @@ snapshots:
     dependencies:
       loader-utils: 2.0.4
       schema-utils: 2.7.1
-      webpack: 4.47.0(webpack-cli@3.3.12)
+      webpack: 4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12)
 
   supports-color@5.5.0:
     dependencies:
@@ -3883,12 +3883,12 @@ snapshots:
       schema-utils: 1.0.0
       serialize-javascript: 4.0.0
       source-map: 0.6.1
-      terser: 4.8.1
-      webpack: 4.47.0(webpack-cli@3.3.12)
+      terser: 4.8.2
+      webpack: 4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12)
       webpack-sources: 1.4.3
       worker-farm: 1.7.0
 
-  terser@4.8.1:
+  terser@4.8.2:
     dependencies:
       acorn: 8.15.0
       commander: 2.20.3
@@ -4050,20 +4050,20 @@ snapshots:
       webidl-conversions: 4.0.2
       xml-name-validator: 3.0.0
 
-  watchpack-chokidar2@2.0.1:
+  watchpack-chokidar2@2.0.1(supports-color@6.1.0):
     dependencies:
-      chokidar: 2.1.8
+      chokidar: 2.1.8(supports-color@6.1.0)
     transitivePeerDependencies:
       - supports-color
     optional: true
 
-  watchpack@1.7.5:
+  watchpack@1.7.5(supports-color@6.1.0):
     dependencies:
       graceful-fs: 4.2.11
       neo-async: 2.6.2
     optionalDependencies:
       chokidar: 3.6.0
-      watchpack-chokidar2: 2.0.1
+      watchpack-chokidar2: 2.0.1(supports-color@6.1.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -4081,7 +4081,7 @@ snapshots:
       loader-utils: 1.4.2
       supports-color: 6.1.0
       v8-compile-cache: 2.4.0
-      webpack: 4.47.0(webpack-cli@3.3.12)
+      webpack: 4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12)
       yargs: 13.3.2
 
   webpack-sources@1.4.3:
@@ -4089,7 +4089,7 @@ snapshots:
       source-list-map: 2.0.1
       source-map: 0.6.1
 
-  webpack@4.47.0(webpack-cli@3.3.12):
+  webpack@4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12):
     dependencies:
       '@webassemblyjs/ast': 1.9.0
       '@webassemblyjs/helper-module-context': 1.9.0
@@ -4112,7 +4112,7 @@ snapshots:
       schema-utils: 1.0.0
       tapable: 1.1.3
       terser-webpack-plugin: 1.4.6(webpack@4.47.0)
-      watchpack: 1.7.5
+      watchpack: 1.7.5(supports-color@6.1.0)
       webpack-sources: 1.4.3
     optionalDependencies:
       webpack-cli: 3.3.12(webpack@4.47.0)
